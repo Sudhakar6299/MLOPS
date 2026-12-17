@@ -1,0 +1,683 @@
+{
+  "Rice": {
+    "category": "Cereal",
+    "seasons": [
+      "Kharif",
+      "Rabi",
+      "Summer"
+    ],
+    "n_range": [
+      80,
+      140
+    ],
+    "p_range": [
+      35,
+      65
+    ],
+    "k_range": [
+      35,
+      65
+    ],
+    "ph_range": [
+      5.5,
+      7.2
+    ],
+    "temp_range": [
+      21.0,
+      34.0
+    ],
+    "rain_range": [
+      1000,
+      2200
+    ],
+    "humidity_range": [
+      65,
+      92
+    ],
+    "water_req_mm": 1200,
+    "duration_days": "110-145 days",
+    "notes": "High water demand; thrives in alluvial/clayey soils with standing moisture or assured irrigation."
+  },
+  "Wheat": {
+    "category": "Cereal",
+    "seasons": [
+      "Rabi"
+    ],
+    "n_range": [
+      90,
+      150
+    ],
+    "p_range": [
+      40,
+      70
+    ],
+    "k_range": [
+      30,
+      60
+    ],
+    "ph_range": [
+      6.0,
+      7.8
+    ],
+    "temp_range": [
+      12.0,
+      24.0
+    ],
+    "rain_range": [
+      300,
+      750
+    ],
+    "humidity_range": [
+      45,
+      75
+    ],
+    "water_req_mm": 450,
+    "duration_days": "120-140 days",
+    "notes": "Cool winter temperatures during tillering; sensitive to heat stress at grain filling."
+  },
+  "Maize": {
+    "category": "Cereal",
+    "seasons": [
+      "Kharif",
+      "Rabi",
+      "Summer"
+    ],
+    "n_range": [
+      80,
+      130
+    ],
+    "p_range": [
+      40,
+      70
+    ],
+    "k_range": [
+      30,
+      55
+    ],
+    "ph_range": [
+      5.8,
+      7.5
+    ],
+    "temp_range": [
+      18.0,
+      32.0
+    ],
+    "rain_range": [
+      500,
+      1050
+    ],
+    "humidity_range": [
+      50,
+      80
+    ],
+    "water_req_mm": 550,
+    "duration_days": "95-115 days",
+    "notes": "Requires well-drained loamy soils; sensitive to waterlogging."
+  },
+  "Jowar (Sorghum)": {
+    "category": "Millet",
+    "seasons": [
+      "Kharif",
+      "Rabi"
+    ],
+    "n_range": [
+      50,
+      90
+    ],
+    "p_range": [
+      25,
+      50
+    ],
+    "k_range": [
+      25,
+      50
+    ],
+    "ph_range": [
+      6.0,
+      8.2
+    ],
+    "temp_range": [
+      22.0,
+      35.0
+    ],
+    "rain_range": [
+      400,
+      850
+    ],
+    "humidity_range": [
+      40,
+      75
+    ],
+    "water_req_mm": 420,
+    "duration_days": "100-120 days",
+    "notes": "Drought-resilient rainfed millet suited to semi-arid Deccan and central plateaus."
+  },
+  "Bajra (Pearl Millet)": {
+    "category": "Millet",
+    "seasons": [
+      "Kharif",
+      "Summer"
+    ],
+    "n_range": [
+      40,
+      80
+    ],
+    "p_range": [
+      20,
+      45
+    ],
+    "k_range": [
+      20,
+      45
+    ],
+    "ph_range": [
+      6.2,
+      8.3
+    ],
+    "temp_range": [
+      25.0,
+      38.0
+    ],
+    "rain_range": [
+      250,
+      650
+    ],
+    "humidity_range": [
+      30,
+      68
+    ],
+    "water_req_mm": 320,
+    "duration_days": "80-95 days",
+    "notes": "Highly drought-tolerant; performs well in sandy-loam arid and semi-arid regions."
+  },
+  "Ragi (Finger Millet)": {
+    "category": "Millet",
+    "seasons": [
+      "Kharif",
+      "Rabi"
+    ],
+    "n_range": [
+      40,
+      75
+    ],
+    "p_range": [
+      25,
+      45
+    ],
+    "k_range": [
+      25,
+      45
+    ],
+    "ph_range": [
+      5.0,
+      7.5
+    ],
+    "temp_range": [
+      20.0,
+      31.0
+    ],
+    "rain_range": [
+      500,
+      1000
+    ],
+    "humidity_range": [
+      55,
+      82
+    ],
+    "water_req_mm": 400,
+    "duration_days": "105-120 days",
+    "notes": "Adaptable to red loamy and slightly acidic soils; rich in calcium and resilient to dry spells."
+  },
+  "Chickpea (Gram)": {
+    "category": "Pulse",
+    "seasons": [
+      "Rabi"
+    ],
+    "n_range": [
+      20,
+      45
+    ],
+    "p_range": [
+      40,
+      70
+    ],
+    "k_range": [
+      25,
+      55
+    ],
+    "ph_range": [
+      6.0,
+      8.0
+    ],
+    "temp_range": [
+      15.0,
+      26.0
+    ],
+    "rain_range": [
+      300,
+      650
+    ],
+    "humidity_range": [
+      35,
+      65
+    ],
+    "water_req_mm": 300,
+    "duration_days": "100-120 days",
+    "notes": "Fixes atmospheric nitrogen; thrives on residual soil moisture in cool dry winters."
+  },
+  "Arhar/Tur (Pigeonpea)": {
+    "category": "Pulse",
+    "seasons": [
+      "Kharif"
+    ],
+    "n_range": [
+      20,
+      45
+    ],
+    "p_range": [
+      40,
+      65
+    ],
+    "k_range": [
+      25,
+      50
+    ],
+    "ph_range": [
+      5.8,
+      7.8
+    ],
+    "temp_range": [
+      22.0,
+      34.0
+    ],
+    "rain_range": [
+      550,
+      1100
+    ],
+    "humidity_range": [
+      50,
+      80
+    ],
+    "water_req_mm": 450,
+    "duration_days": "150-180 days",
+    "notes": "Deep-rooted nitrogen-fixing pulse suited to well-drained black and red soils."
+  },
+  "Moong (Green Gram)": {
+    "category": "Pulse",
+    "seasons": [
+      "Kharif",
+      "Summer",
+      "Rabi"
+    ],
+    "n_range": [
+      15,
+      35
+    ],
+    "p_range": [
+      35,
+      55
+    ],
+    "k_range": [
+      20,
+      45
+    ],
+    "ph_range": [
+      6.2,
+      7.8
+    ],
+    "temp_range": [
+      24.0,
+      35.0
+    ],
+    "rain_range": [
+      400,
+      800
+    ],
+    "humidity_range": [
+      45,
+      75
+    ],
+    "water_req_mm": 280,
+    "duration_days": "60-75 days",
+    "notes": "Short-duration pulse ideal for summer/catch cropping and improving soil nitrogen."
+  },
+  "Urad (Black Gram)": {
+    "category": "Pulse",
+    "seasons": [
+      "Kharif",
+      "Rabi",
+      "Summer"
+    ],
+    "n_range": [
+      15,
+      35
+    ],
+    "p_range": [
+      35,
+      55
+    ],
+    "k_range": [
+      20,
+      45
+    ],
+    "ph_range": [
+      6.0,
+      7.8
+    ],
+    "temp_range": [
+      23.0,
+      34.0
+    ],
+    "rain_range": [
+      450,
+      900
+    ],
+    "humidity_range": [
+      55,
+      80
+    ],
+    "water_req_mm": 300,
+    "duration_days": "70-85 days",
+    "notes": "Prefers moisture-retentive loams; tolerates moderate rainfall."
+  },
+  "Soybean": {
+    "category": "Oilseed",
+    "seasons": [
+      "Kharif"
+    ],
+    "n_range": [
+      25,
+      55
+    ],
+    "p_range": [
+      50,
+      85
+    ],
+    "k_range": [
+      35,
+      65
+    ],
+    "ph_range": [
+      6.0,
+      7.5
+    ],
+    "temp_range": [
+      22.0,
+      31.0
+    ],
+    "rain_range": [
+      600,
+      1050
+    ],
+    "humidity_range": [
+      58,
+      84
+    ],
+    "water_req_mm": 500,
+    "duration_days": "95-110 days",
+    "notes": "Thrives in well-drained vertisols (black soils) of central India."
+  },
+  "Groundnut": {
+    "category": "Oilseed",
+    "seasons": [
+      "Kharif",
+      "Rabi",
+      "Summer"
+    ],
+    "n_range": [
+      20,
+      45
+    ],
+    "p_range": [
+      40,
+      70
+    ],
+    "k_range": [
+      35,
+      65
+    ],
+    "ph_range": [
+      5.8,
+      7.4
+    ],
+    "temp_range": [
+      24.0,
+      33.0
+    ],
+    "rain_range": [
+      450,
+      900
+    ],
+    "humidity_range": [
+      50,
+      78
+    ],
+    "water_req_mm": 480,
+    "duration_days": "105-125 days",
+    "notes": "Requires friable sandy-loam soil for peg penetration and pod development."
+  },
+  "Rapeseed & Mustard": {
+    "category": "Oilseed",
+    "seasons": [
+      "Rabi"
+    ],
+    "n_range": [
+      60,
+      100
+    ],
+    "p_range": [
+      35,
+      60
+    ],
+    "k_range": [
+      25,
+      50
+    ],
+    "ph_range": [
+      6.0,
+      8.0
+    ],
+    "temp_range": [
+      14.0,
+      25.0
+    ],
+    "rain_range": [
+      250,
+      550
+    ],
+    "humidity_range": [
+      40,
+      70
+    ],
+    "water_req_mm": 320,
+    "duration_days": "110-135 days",
+    "notes": "Low water footprint winter oilseed; responds strongly to sulphur availability."
+  },
+  "Cotton": {
+    "category": "Fiber",
+    "seasons": [
+      "Kharif"
+    ],
+    "n_range": [
+      80,
+      130
+    ],
+    "p_range": [
+      40,
+      70
+    ],
+    "k_range": [
+      40,
+      75
+    ],
+    "ph_range": [
+      6.2,
+      8.2
+    ],
+    "temp_range": [
+      24.0,
+      35.0
+    ],
+    "rain_range": [
+      550,
+      1050
+    ],
+    "humidity_range": [
+      45,
+      76
+    ],
+    "water_req_mm": 700,
+    "duration_days": "150-180 days",
+    "notes": "Deep black cotton soil (vertisol) specialist; needs dry sunny weather during boll opening."
+  },
+  "Sugarcane": {
+    "category": "Cash Crop",
+    "seasons": [
+      "Whole Year",
+      "Kharif"
+    ],
+    "n_range": [
+      130,
+      220
+    ],
+    "p_range": [
+      55,
+      95
+    ],
+    "k_range": [
+      65,
+      115
+    ],
+    "ph_range": [
+      6.0,
+      7.8
+    ],
+    "temp_range": [
+      22.0,
+      34.0
+    ],
+    "rain_range": [
+      1100,
+      2100
+    ],
+    "humidity_range": [
+      60,
+      86
+    ],
+    "water_req_mm": 1650,
+    "duration_days": "300-365 days",
+    "notes": "Very high water and nutrient demand; viable only with assured canal/borewell or high rainfall."
+  },
+  "Jute": {
+    "category": "Fiber",
+    "seasons": [
+      "Kharif"
+    ],
+    "n_range": [
+      55,
+      90
+    ],
+    "p_range": [
+      25,
+      45
+    ],
+    "k_range": [
+      30,
+      55
+    ],
+    "ph_range": [
+      5.5,
+      7.2
+    ],
+    "temp_range": [
+      25.0,
+      34.0
+    ],
+    "rain_range": [
+      1250,
+      2400
+    ],
+    "humidity_range": [
+      72,
+      94
+    ],
+    "water_req_mm": 900,
+    "duration_days": "120-140 days",
+    "notes": "Warm, humid alluvial deltas with abundant pre-monsoon/monsoon rainfall for retting."
+  },
+  "Potato": {
+    "category": "Horticulture",
+    "seasons": [
+      "Rabi",
+      "Kharif"
+    ],
+    "n_range": [
+      100,
+      150
+    ],
+    "p_range": [
+      55,
+      90
+    ],
+    "k_range": [
+      75,
+      130
+    ],
+    "ph_range": [
+      5.2,
+      6.8
+    ],
+    "temp_range": [
+      14.0,
+      23.0
+    ],
+    "rain_range": [
+      350,
+      750
+    ],
+    "humidity_range": [
+      55,
+      80
+    ],
+    "water_req_mm": 500,
+    "duration_days": "85-110 days",
+    "notes": "Prefers loose sandy loam and cool tuberization temperatures."
+  },
+  "Banana": {
+    "category": "Horticulture",
+    "seasons": [
+      "Whole Year"
+    ],
+    "n_range": [
+      120,
+      190
+    ],
+    "p_range": [
+      50,
+      85
+    ],
+    "k_range": [
+      110,
+      180
+    ],
+    "ph_range": [
+      6.0,
+      7.6
+    ],
+    "temp_range": [
+      22.0,
+      33.0
+    ],
+    "rain_range": [
+      1100,
+      2200
+    ],
+    "humidity_range": [
+      65,
+      90
+    ],
+    "water_req_mm": 1450,
+    "duration_days": "300-350 days",
+    "notes": "High potassium and steady moisture requirement; sensitive to frost and waterlogging."
+  }
+}

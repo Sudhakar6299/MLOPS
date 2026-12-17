@@ -1,0 +1,60 @@
+{
+  "global_feature_importance": [
+    {
+      "feature": "nitrogen",
+      "label": "Nitrogen (kg/ha)",
+      "rf_importance": 0.2059,
+      "xgb_importance": 0.2167,
+      "mean_abs_shap": 0.9345
+    },
+    {
+      "feature": "rainfall",
+      "label": "Seasonal Rainfall (mm)",
+      "rf_importance": 0.1888,
+      "xgb_importance": 0.198,
+      "mean_abs_shap": 0.8607
+    },
+    {
+      "feature": "potassium",
+      "label": "Potassium (kg/ha)",
+      "rf_importance": 0.1839,
+      "xgb_importance": 0.1766,
+      "mean_abs_shap": 0.7554
+    },
+    {
+      "feature": "phosphorus",
+      "label": "Phosphorus (kg/ha)",
+      "rf_importance": 0.1181,
+      "xgb_importance": 0.1129,
+      "mean_abs_shap": 0.5367
+    },
+    {
+      "feature": "temperature",
+      "label": "Temperature (\u00b0C)",
+      "rf_importance": 0.1187,
+      "xgb_importance": 0.1273,
+      "mean_abs_shap": 0.5026
+    },
+    {
+      "feature": "humidity",
+      "label": "Relative Humidity (%)",
+      "rf_importance": 0.0817,
+      "xgb_importance": 0.0776,
+      "mean_abs_shap": 0.3391
+    },
+    {
+      "feature": "ph",
+      "label": "Soil pH",
+      "rf_importance": 0.0647,
+      "xgb_importance": 0.0548,
+      "mean_abs_shap": 0.2531
+    },
+    {
+      "feature": "organic_carbon",
+      "label": "Organic Carbon (%)",
+      "rf_importance": 0.0382,
+      "xgb_importance": 0.036,
+      "mean_abs_shap": 0.1259
+    }
+  ]
+}

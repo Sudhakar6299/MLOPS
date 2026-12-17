@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment & secrets
+.env
+*.local.env
+
+# MLflow local store
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Large binary model/data files (versioned metadata & small artifacts are tracked)
+*.joblib
+*.pkl
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+data/raw/*.csv
+data/processed/*.csv
+
+# Logs
+logs/
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

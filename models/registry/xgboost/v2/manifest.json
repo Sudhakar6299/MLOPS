@@ -1,0 +1,22 @@
+{
+  "model_name": "xgboost",
+  "version": "v2",
+  "training_timestamp": "2026-12-17T11:05:28.749919+00:00",
+  "dataset_checksum": "a458f79a2cdd66594294b0917b30b963506514f96b2306dfe92dfc8f7a4f830a",
+  "configuration": {
+    "n_estimators": 200,
+    "max_depth": 5,
+    "learning_rate": 0.08,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "eval_metric": "mlogloss",
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "evaluation_metrics": {
+    "cv_macro_f1": 0.6417,
+    "cv_balanced_accuracy": 0.6426,
+    "top3_hit_rate": 0.9039
+  },
+  "artifact_location": "models/registry/xgboost/v2"
+}

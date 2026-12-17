@@ -1,0 +1,5 @@
+# MLflow Experiment Tracking Configuration
+tracking_uri: "sqlite:///mlflow.db"
+experiment_name: "cropnexa-crop-recommendation"
+artifact_location: "mlartifacts"
+registered_model_prefix: "cropnexa"

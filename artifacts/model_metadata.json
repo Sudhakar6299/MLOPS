@@ -1,0 +1,94 @@
+{
+  "feature_names": [
+    "nitrogen",
+    "phosphorus",
+    "potassium",
+    "ph",
+    "organic_carbon",
+    "temperature",
+    "humidity",
+    "rainfall"
+  ],
+  "feature_labels": {
+    "nitrogen": "Nitrogen (kg/ha)",
+    "phosphorus": "Phosphorus (kg/ha)",
+    "potassium": "Potassium (kg/ha)",
+    "ph": "Soil pH",
+    "organic_carbon": "Organic Carbon (%)",
+    "temperature": "Temperature (\u00b0C)",
+    "humidity": "Relative Humidity (%)",
+    "rainfall": "Seasonal Rainfall (mm)"
+  },
+  "classes": [
+    "Arhar/Tur (Pigeonpea)",
+    "Bajra (Pearl Millet)",
+    "Banana",
+    "Chickpea (Gram)",
+    "Cotton",
+    "Groundnut",
+    "Jowar (Sorghum)",
+    "Jute",
+    "Maize",
+    "Moong (Green Gram)",
+    "Potato",
+    "Ragi (Finger Millet)",
+    "Rapeseed & Mustard",
+    "Rice",
+    "Soybean",
+    "Sugarcane",
+    "Urad (Black Gram)",
+    "Wheat"
+  ],
+  "n_samples": 6480,
+  "n_crops": 18,
+  "dataset_checksum": "a458f79a2cdd66594294b0917b30b963506514f96b2306dfe92dfc8f7a4f830a",
+  "validation_scheme": "5-Fold StratifiedKFold (Out-of-Fold, leakage-safe)",
+  "models": {
+    "random_forest": {
+      "version": "v3",
+      "cv_macro_f1": 0.6489,
+      "cv_balanced_accuracy": 0.6515,
+      "top3_hit_rate": 0.9114
+    },
+    "xgboost": {
+      "version": "v3",
+      "cv_macro_f1": 0.6417,
+      "cv_balanced_accuracy": 0.6426,
+      "top3_hit_rate": 0.9039
+    }
+  },
+  "feature_bounds": {
+    "nitrogen": {
+      "min": 10.0,
+      "max": 320.0
+    },
+    "phosphorus": {
+      "min": 5.0,
+      "max": 117.82
+    },
+    "potassium": {
+      "min": 10.0,
+      "max": 226.64
+    },
+    "ph": {
+      "min": 4.4,
+      "max": 9.0
+    },
+    "organic_carbon": {
+      "min": 0.15,
+      "max": 1.155
+    },
+    "temperature": {
+      "min": 8.0,
+      "max": 42.0
+    },
+    "humidity": {
+      "min": 20.0,
+      "max": 98.0
+    },
+    "rainfall": {
+      "min": 120.0,
+      "max": 3036.8
+    }
+  }
+}
