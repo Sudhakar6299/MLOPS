@@ -3,8 +3,14 @@ import pytest
 from fastapi.testclient import TestClient
 
 from api.application import app
+from src.training.versioning import ModelRegistry
 
 client = TestClient(app)
+
+
+def _has_trained_model() -> bool:
+    versions = ModelRegistry("models/registry").list_versions("random_forest")
+    return any((Path(v["artifact_location"]) / "model.joblib").exists() for v in versions)
 
 
 def test_health_endpoint():
@@ -14,7 +20,7 @@ def test_health_endpoint():
 
 
 @pytest.mark.skipif(
-    not Path("models/registry/random_forest/v1/model.joblib").exists(),
+    not _has_trained_model(),
     reason="Trained model artifacts not present in models/registry",
 )
 def test_recommend_and_monitoring_endpoints():
